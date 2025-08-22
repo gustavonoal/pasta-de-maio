@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header {
+    background-color: #3246b4;
+    color: #000000;
+    padding: 20px;
+    text-align: center;
+}
+main {
+    display: flex;
+    flex: 1;
+    text-align: center;
+}
+aside {
+    background-color: #49a9cf;
+    color: #000000;
+    padding: 20px;
+    width: 200px;
+}
+section {
+    background-color: #ecf0f1;
+    padding: 50px;
+    flex: 1;
+}
+footer {
+    background-color: #16395f;
+    color: #000000;
+    padding: 20px;
+    text-align: center;
+}
